@@ -1,0 +1,11 @@
+.venv/
+.env
+.idea/
+__pycache__/
+.pytest_cache/
+.coverage
+reports/
+*.xlsx
+*.xls
+*.log
+
